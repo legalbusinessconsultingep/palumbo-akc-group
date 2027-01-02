@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://legalbusinessconsultingep.github.io/palumbo-akc-group/sitemap.xml
